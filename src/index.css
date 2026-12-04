@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --brand-turquesa: #10B2B7;
+    --brand-amarelo: #FFC414;
+    --brand-petroleo: #17383D;
+    --brand-cinza: #52676B;
+    --brand-neutro: #F0F7F7;
+  }
+
+  body {
+    background-color: var(--brand-neutro);
+    color: var(--brand-petroleo);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    color: var(--brand-petroleo);
+    font-weight: 600;
+  }
+}
+
+/* Tabular figures for financial and numeric data */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #E2ECEC;
+}
+::-webkit-scrollbar-thumb {
+  background: #10B2B7;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0d9498;
+}

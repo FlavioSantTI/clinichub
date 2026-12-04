@@ -1,0 +1,6 @@
+{
+  "name": "Módulo de Orçamentos Inteligentes",
+  "description": "Plataforma SaaS MedTech para composição de custos por procedimento odontológico, apuração de margem de contribuição e motor financeiro multiclínica.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
